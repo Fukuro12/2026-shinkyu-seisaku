@@ -1,0 +1,254 @@
+@charset "utf-8";
+
+/*メモ　カテゴリーボタン調整中*/
+body{
+    background-color: #f0faff;
+    margin: 0;
+    /*PC内にあるか不明(多分無さそうなので一旦コメントアウト)*/
+    /*font-family: sans-serif;*/
+}
+
+.card h2, .record h2, .situation h2, .category h2{
+    margin-top: 5px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.side-category h3{
+    padding-top: 100px;
+}
+
+.side-category ul{
+    list-style: none;
+    padding: 0;
+}
+
+.side-category a{
+    text-decoration: none;
+    color: #333333;
+    display: block;
+    padding: 10px;
+}
+
+.dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.blue { background-color: #55bce9; }
+.green { background-color: #5caf78; }
+.orange { background-color: #ffad50; }
+.purple { background-color: #a77bea; }
+.gray { background-color: #aab4c0; }
+
+main{
+    margin-left: 220px;
+    padding: 20px;
+}
+
+aside{
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    background-color: #ebfeff;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+
+nav{
+    margin-bottom: 100px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #333333;
+    display: block;
+    padding: 12px;
+}
+a:hover{
+    color: rgb(3, 20, 255);
+}
+
+.top h3{
+    font-size: 45px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.top p{
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.card{
+    /*background-color: #daf3ff;*/
+    padding: 10px;
+    /*border-radius: 12px;
+    border: 2.5px solid #00bfff;*/
+    margin-bottom: 10px;
+}
+
+.card h2{
+
+}
+
+.card ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.card li{
+    flex: 1;
+    text-align: center;
+    background-color: #daf3ff;
+    border: 2.5px solid #00bfff;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.number{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.record{
+    background-color: #daf3ff;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2.5px solid #00bfff;
+    margin-bottom: 10px;
+}
+
+.record h2{
+    margin-bottom: 20px;
+}
+
+.record h3{
+    font-weight: bold;
+}
+
+.record li{
+    margin-bottom: 20px;
+}
+
+.subcate{
+    font-size: 15px;
+    background-color: #6cc2e7;;
+    border-radius: 20px;
+    padding: 8px 15px;
+    display: inline-block;
+}
+
+.record time{
+    font-size: 15px;
+    color: #7d7d7d; 
+}
+
+.record-info{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.situation{
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2.5px solid #00bfff;
+    margin-bottom: 20px;
+}
+
+.situation h2{
+
+}
+
+.graph{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 200px;
+    gap: 20px;
+}
+
+.bar{
+    flex: 1;
+    text-align: center;
+}
+
+.bar div{
+    background-color: #55bce9;
+    width: 100%;
+    border-radius: 6px 6px 0 0;
+}
+
+.june{
+    height: 50px;
+}
+.july{
+    height: 100px;
+}
+.aug{
+    height: 90px;
+}
+.sep{
+    height: 80px;
+}
+.oct{
+    height: 60px;
+}
+.nov{
+    height: 30px;
+}
+
+.category{
+    /*background-color: #daf3ff;*/
+    padding: 10px;
+   /* border-radius: 12px;
+    border: 2.5px solid #00bfff;*/
+    margin-bottom: 20px;
+}
+
+.category h2{
+    margin-bottom: 30px;
+}
+
+.category ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+}
+
+.category li{
+    flex: 1;
+    background-color: #beebff;
+    text-align: center;
+    border: 2.5px solid #00bfff;
+    border-radius: 12px;
+    flex: 0 0 150px;
+}
+
+.category a{
+    text-decoration: none;
+    color: #000000;
+    display: block;
+    padding: 12px;
+
+}
+.category a:hover{
+    color: rgb(3, 20, 255);
+}
