@@ -149,8 +149,22 @@ a:hover{
 
 
 /*.record=最近の学習記録*/
-.record h2{
+.record-header{
     margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.record a{
+    text-decoration: none;
+    color: #333333;
+    display: block;
+    padding: 10px;
+}
+
+.record a:hover{
+    color: rgb(3, 20, 255);   
 }
 
 .record h3{
