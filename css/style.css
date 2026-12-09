@@ -250,10 +250,10 @@ a:hover{
 
 .category ul{
     display: flex;
-    gap: 50px;
+    gap: 12px;
     list-style: none;
     padding: 0;
-    justify-content: center;
+   /* justify-content: center;*/
 }
 
 .category li{
@@ -262,14 +262,19 @@ a:hover{
     text-align: center;
     border: 2.5px solid #00bfff;
     border-radius: 12px;
-    flex: 0 0 150px;
+    /*flex: 0 0 150px;*/
+    min-width: 0;
+
 }
 
 .category a{
     text-decoration: none;
     color: #000000;
-    display: block;
-    padding: 12px;
+    display: flex;
+    padding: 15px 18px;
+    align-items: center;
+    justify-content: space-between;
+
 
 }
 .category a:hover{
