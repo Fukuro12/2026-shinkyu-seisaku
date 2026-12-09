@@ -1,6 +1,8 @@
 @charset "utf-8";
 
 /*メモ　カテゴリーボタン調整中*/
+
+/*body*/
 body{
     background-color: #f0faff;
     margin: 0;
@@ -8,12 +10,15 @@ body{
     /*font-family: sans-serif;*/
 }
 
+
+/*h2のスタイル*/
 .card h2, .record h2, .situation h2, .category h2{
     margin-top: 5px;
     font-size: 25px;
     font-weight: bold;
 }
 
+/*.side=サイドバー*/
 .side-category h3{
     padding-top: 100px;
 }
@@ -30,6 +35,8 @@ body{
     padding: 10px;
 }
 
+
+/*サイドバー カテゴリー横のカラフルな●*/
 .dot {
     display: inline-block;
     width: 12px;
@@ -43,6 +50,8 @@ body{
 .purple { background-color: #a77bea; }
 .gray { background-color: #aab4c0; }
 
+
+/*mainスタイル*/
 main{
     margin-left: 220px;
     padding: 20px;
@@ -78,6 +87,8 @@ a:hover{
     color: rgb(3, 20, 255);
 }
 
+
+/*.top=おかえりなさい*/
 .top h3{
     font-size: 45px;
     font-weight: bold;
@@ -91,6 +102,8 @@ a:hover{
     font-weight: 500;
 }
 
+
+/*.card=統計カード*/
 .card{
     /*background-color: #daf3ff;*/
     padding: 10px;
@@ -119,6 +132,8 @@ a:hover{
     padding: 20px;
 }
 
+
+/*.number=統計カードの個別のカード*/
 .number{
     font-size: 30px;
     font-weight: bold;
@@ -132,6 +147,8 @@ a:hover{
     margin-bottom: 10px;
 }
 
+
+/*.record=最近の学習記録*/
 .record h2{
     margin-bottom: 20px;
 }
@@ -143,7 +160,7 @@ a:hover{
 .record li{
     margin-bottom: 20px;
 }
-
+/*学習のカテゴリー*/
 .subcate{
     font-size: 15px;
     background-color: #6cc2e7;;
@@ -152,10 +169,12 @@ a:hover{
     display: inline-block;
 }
 
+/*学習日時*/
 .record time{
     font-size: 15px;
     color: #7d7d7d; 
 }
+
 
 .record-info{
     display: flex;
@@ -163,6 +182,7 @@ a:hover{
     gap: 20px;
 }
 
+/*.situation=学習状況*/
 .situation{
     background-color: #ffffff;
     padding: 10px;
@@ -175,6 +195,7 @@ a:hover{
 
 }
 
+/*.graph=グラフ*/
 .graph{
     display: flex;
     align-items: flex-end;
@@ -213,6 +234,8 @@ a:hover{
     height: 30px;
 }
 
+
+/*.category=カテゴリー*/
 .category{
     /*background-color: #daf3ff;*/
     padding: 10px;
